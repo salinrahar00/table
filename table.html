@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table</title>
+    <link rel="icon" href="assets/image/png/dogman.png ">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+    * {
+        font-family: "Poppins", sans-serif;
+
+    }
+
+    .container {
+        padding: 0 20px;
+        margin: 0;
+        max-width: 1358px !important;
+
+    }
+
+    .main {
+        background-color: black;
+        min-height: 100vh;
+        max-width: 1920px;
+        padding: 130px 0px 304px;
+
+    }
+
+    .head {
+        font-style: SemiBold;
+        font-size: 48px;
+        line-height: 128%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+        padding: 0px 0 32px;
+
+
+    }
+
+    h2 {
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 22px;
+        line-height: 150%;
+        margin-bottom: 0;
+        color: #FFFFFF;
+        margin-bottom: 16px;
+    }
+
+    h3 {
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 14px;
+        line-height: 180%;
+        margin-bottom: 0;
+        white-space: nowrap;
+        color: #FFFFFF;
+
+    }
+
+    .rate {
+        font-style: SemiBold;
+        font-size: 28px;
+        line-height: 150%;
+        margin-bottom: 0;
+        color: #FFFFFF;
+
+    }
+
+    .rate2 {
+        font-style: SemiBold;
+        font-size: 28px;
+        line-height: 150%;
+        margin-bottom: 0;
+        color: #FFFFFF;
+    }
+
+    .rectangle:hover .rate {
+        color: #F06500;
+    }
+
+
+    .rectangle::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 10px;
+        padding: 1px;
+        background: linear-gradient(95.21deg, rgba(255, 255, 255, 0.2) -0.59%, rgba(255, 255, 255, 0.092) 106.99%);
+        mask:
+            linear-gradient(#000 0 0) content-box,
+            linear-gradient(#000 0 0);
+        mask-composite: exclude;
+    }
+
+    .rectangle {
+        max-width: 424px;
+        border-radius: 10px;
+        padding: 16px 20px 22px 20px;
+        background: linear-gradient(94.88deg, rgba(255, 255, 255, 0.1) 0.97%, rgba(255, 255, 255, 0) 103.14%);
+        overflow: hidden;
+    }
+
+    .details-parent {
+        gap: 106px;
+    }
+
+    .rect-parent {
+        gap: 23px;
+    }
+
+    .mid-part::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 10px;
+        padding: 1px;
+        background: linear-gradient(95.21deg, rgba(255, 255, 255, 0.2) -0.59%, rgba(255, 255, 255, 0.092) 106.99%);
+        mask:
+            linear-gradient(#000 0 0) content-box,
+            linear-gradient(#000 0 0);
+        mask-composite: exclude;
+    }
+
+    .mid-part {
+        border-radius: 10px;
+        background: linear-gradient(94.88deg, rgba(255, 255, 255, 0.05) 0.97%, rgba(255, 255, 255, 0) 103.14%);
+        margin-top: 22px;
+        padding: 67px 97px 70px 66px; 
+
+    }
+
+    .all-box {
+        width: 303px;
+        padding-top: 27px;
+
+    }
+
+    .box-parent {
+        gap: 25px;
+        margin-bottom: 15px;
+    }
+
+    .box {
+        background-color: #00E396;
+        width: 50px;
+        height: 50px;
+        border: none;
+        border-radius: 4px;
+    }
+
+    .box.clr1 {
+        background-color: #F06500;
+
+    }
+
+    .box.clr2 {
+        background-color: #8B35E2;
+
+    }
+
+    .box.clr3 {
+        background-color: #00B2FF;
+
+    }
+
+    .box.clr4 {
+        background-color: #FFA800;
+
+    }
+
+    .box.clr5 {
+        background-color: #FF4560;
+
+    }
+
+    .sed {
+        font-style: SemiBold;
+        font-size: 18px;
+        line-height: 180%;
+        letter-spacing: 0%;
+        color: #FFFFFF;
+        margin: 0;
+        white-space: nowrap;
+
+    }
+
+    .table-flow {
+        overflow-x: scroll;
+    }
+
+
+
+    .heading {
+        background-color: black;
+        color: #FFFFFF;
+        font-size: 18px;
+        line-height: 180%;
+        min-height: 68px;
+         
+    }
+
+    .seddigp {
+        color: #FFFFFF;
+    }
+
+    .table-head {
+        padding-bottom: 22px;
+        width: 105px; 
+
+    }
+
+    .table-bootom {
+        color: #B9B8B8;
+        min-width: 1318px;
+        min-height: 396px;
+        margin-top: 14px;
+        background: linear-gradient(94.88deg, rgba(255, 255, 255, 0.05) 0.97%, rgba(255, 255, 255, 0) 103.14%);
+
+    }
+
+    tbody::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 10px;
+        padding: 1px;
+        background: linear-gradient(95.21deg, rgba(255, 255, 255, 0.2) -0.59%, rgba(255, 255, 255, 0.092) 106.99%);
+        mask:
+            linear-gradient(#000 0 0) content-box,
+            linear-gradient(#000 0 0);
+        mask-composite: exclude;
+    }
+
+    tbody {
+        position: relative;
+        border-radius: 10px;
+    }
+
+    @media (max-width:1520px) {
+
+        .rect-parent {
+            flex-wrap: wrap;
+        }
+
+        .mid-part { 
+            justify-content: center;
+
+        }
+
+        .circle {
+            max-width: 361px;
+            width: 100%;
+            height: 100%;
+        }
+
+        .dogman {
+            width: 100%;
+            max-width: 240px;
+            height: 365px;
+        }
+
+    }
+
+    @media (max-width:375px) {
+        .main{
+            padding: 30px 0 30px;
+        }
+        .head {
+            font-size: 36px;
+        }
+
+        .details-parent {
+            display: flex;
+            gap: 50px;
+        }
+        .table-bootom{
+            max-width: 900px;
+        }
+        .table-head{
+            width: 60px; 
+        }
+
+    }
+</style>
+
+<body>
+    <div class="main d-flex justify-content-center w-100">
+        <div class="container">
+            <h1 class="head fw-semibold text-center">Tokenomics</h1>
+            <div class="rect-parent d-flex justify-content-center">
+                <div class="rectangle position-relative w-100 ">
+                    <h2>Liquidity</h2>
+                    <div class="details-parent d-flex ">
+                        <div class="details">
+                            <h3>When Buying </h3>
+                            <p class="rate fw-semibold">3-5%</p>
+                        </div>
+                        <div class="details">
+                            <h3>When Selling</h3>
+                            <p class="rate2 fw-semibold">3-5%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="rectangle position-relative w-100">
+                    <h2>Liquidity</h2>
+                    <div class="details-parent d-flex">
+                        <div class="details">
+                            <h3>When Buying </h3>
+                            <p class="rate fw-semibold">3-5%</p>
+                        </div>
+                        <div class="details">
+                            <h3>When Selling</h3>
+                            <p class="rate2 fw-semibold">3-5%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="rectangle position-relative w-100 ">
+                    <h2>Liquidity</h2>
+                    <div class="details-parent d-flex">
+                        <div class="details">
+                            <h3>When Buying </h3>
+                            <p class="rate fw-semibold">3-5%</p>
+                        </div>
+                        <div class="details">
+                            <h3>When Selling</h3>
+                            <p class="rate2 fw-semibold">3-5%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mid-part d-flex flex-wrap justify-content-between position-relative w-100">
+                <img class="circle" width="361" height="361" src="assets/image/png/circle.png" alt="circle">
+                <div class="all-box">
+                    <div class="box-parent d-flex  align-items-center align-middle">
+                        <div class="box"></div>
+                        <p class="sed fw-semibold">Sed sem</p>
+                    </div>
+                    <div class="box-parent d-flex  align-items-center align-middle">
+                        <div class="box clr1"></div>
+                        <p class="sed fw-semibold">Sed sem</p>
+                    </div>
+                    <div class="box-parent d-flex  align-items-center align-middle">
+                        <div class="box clr2"></div>
+                        <p class="sed fw-semibold">Sed sem</p>
+                    </div>
+                    <div class="box-parent d-flex  align-items-center align-middle">
+                        <div class="box clr3"></div>
+                        <p class="sed fw-semibold">Sed sem</p>
+                    </div>
+                    <div class="box-parent d-flex  align-items-center align-middle">
+                        <div class="box clr4"></div>
+                        <p class="sed fw-semibold">Sed sem</p>
+                    </div>
+                    <div class="box-parent d-flex  align-items-center align-middle">
+                        <div class="box clr5"></div>
+                        <p class="sed fw-semibold">Sed sem</p>
+                    </div>
+                </div>
+                <img class="dogman" width="315" height="437" src="assets/image/png/dogman.png" alt="dogman">
+            </div>
+            <div class="table-flow">
+                <table class="table-bootom w-100 text-center table-borderless align-middle mb-0" cellpadding="0"
+                    cellspacing="0">
+                    <thead class="heading fw-semibold">
+                        <th class="table-head"></th>
+                        <th class="table-head">Token</th>
+                        <th class="table-head">Percentage</th>
+                        <th class="table-head">Token Price</th>
+                        <th class="table-head">Token Price</th>
+                        <th class="table-head">Total Amount</th>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="seddigp">Seddigq</td>
+                            <td>1,00,000</td>
+                            <td>12%</td>
+                            <td>58.3</td>
+                            <td>12%</td>
+                            <td>10% Monthly</td>
+                        </tr>
+                        <tr>
+                            <td class="seddigp">Seddigq</td>
+                            <td>1,00,000</td>
+                            <td>12%</td>
+                            <td>58.3</td>
+                            <td>12%</td>
+                            <td>10% Monthly</td>
+                        </tr>
+                        <tr>
+                            <td class="seddigp">Seddigq</td>
+                            <td>1,00,000</td>
+                            <td>12%</td>
+                            <td>58.3</td>
+                            <td>12%</td>
+                            <td>10% Monthly</td>
+                        </tr>
+                        <tr>
+                            <td class="seddigp">Seddigq</td>
+                            <td>1,00,000</td>
+                            <td>12%</td>
+                            <td>58.3</td>
+                            <td>12%</td>
+                            <td>10% Monthly</td>
+                        </tr>
+                        <tr>
+                            <td class="seddigp">Seddigq</td>
+                            <td>1,00,000</td>
+                            <td>12%</td>
+                            <td>58.3</td>
+                            <td>12%</td>
+                            <td>10% Monthly</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
